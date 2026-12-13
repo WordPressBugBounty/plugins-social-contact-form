@@ -1,18 +1,18 @@
 === Contact Form to Chat Apps | Click to Chat to Order - FormyChat ===
 Contributors: wppool, azizultex, wpdarkmode, iamjafran, devsabbirahmed, shahreyar46, sharifdev
-Tags: whatsapp chat, woocommerce whatsapp, click to chat, whatsapp business, live chat
+Tags: whatsapp chat, whatsapp, click to chat, whatsapp business, telegram
 Requires at least: 5.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 5.6
-Stable tag: 2.16.1
+Stable tag: 2.16.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Connect contact forms and WooCommerce to WhatsApp by live click to chat. Send form data to WhatsApp Business for instant customer engagement
+Connect contact forms and WooCommerce to WhatsApp & Telegram by live click to chat. Send form data to WhatsApp Business for customer engagement
 
 == Description ==
 
-**FormyChat (WhatsApp Contact Form)** allows you to send WordPress contact form submissions directly to your WhatsApp or WhatsApp Business account. It also provides a quick and easy floating chat button that allows visitors to send form data instantly through WhatsApp.
+**FormyChat (WhatsApp Contact Form)** allows you to send WordPress contact form submissions directly to your WhatsApp, WhatsApp Business or Telegram account. It also provides a quick and easy floating chat button that allows visitors to send form data instantly through WhatsApp or Telegram.
 
 **Let’s grow, connect and thrive together!**
 
@@ -23,23 +23,31 @@ Connect contact forms and WooCommerce to WhatsApp by live click to chat. Send fo
 
 👁️ [View Demo](https://lnk.wppool.dev/X51U3qY) | 🚀 [Get ULTIMATE](https://lnk.wppool.dev/X9N1ZSn) | 🤝 [Join Our Facebook Community](https://lnk.wppool.dev/2vkSKvp)
 
-FormyChat connects your WordPress contact forms with WhatsApp to simplify lead collection. The plugin supports automatic redirection to WhatsApp Web for desktop users and WhatsApp Mobile for smartphones. It also supports CRM integrations, native lead storage and management in your WordPress. That’s why, this live chat plugin with WhatsApp integration makes form submissions easier to access and manage leads without relying on email notifications.
+FormyChat connects your WordPress contact forms with WhatsApp and Telegram to simplify lead collection. The plugin supports automatic redirection to WhatsApp Web for desktop users and WhatsApp Mobile for smartphones. It also supports CRM integrations, native lead storage and management in your WordPress. That’s why, this live chat plugin with WhatsApp integration makes form submissions easier to access and manage leads without relying on email notifications.
 
 [youtube https://youtu.be/bjJcWoY-8zA?rel=0]
 
-WhatsApp is a registered trademark of [Meta](https://www.meta.com/).
+WhatsApp is a registered trademark of [Meta](https://www.meta.com/). Telegram is a trademark of its respective owner.
 
 == Quick and Easy Integration Between WhatsApp and WordPress ==
-FormyChat is a simple, powerful, easy-to-use, 100% beginner-friendly WordPress form integration plugin that connects your contact forms directly to WhatsApp and WhatsApp Business. It collects form submission data and sends it instantly to your chosen WhatsApp number.
+FormyChat is a simple, powerful, easy-to-use, 100% beginner-friendly WordPress form integration plugin that connects your contact forms directly to WhatsApp, WhatsApp Business and Telegram. It collects form submission data and sends it instantly to your chosen WhatsApp number or Telegram account.
 
-All form submissions sent through WhatsApp are also saved in your WordPress dashboard as leads. This allows you to track detailed message directories and maintain a full record of customer interactions. FormyChat works as a reliable WhatsApp notification plugin for WordPress sites.
+All form submissions sent through WhatsApp or Telegram are also saved in your WordPress dashboard as leads. This allows you to track detailed message directories and maintain a full record of customer interactions. FormyChat works as a reliable WhatsApp notification plugin for WordPress sites.
+
+== WhatsApp and Telegram in One Widget ==
+Add WhatsApp, Telegram or both to a widget. With two channels, visitors pick one from the channel list, fill in the form and continue in that app.
+
+* **Telegram Channel:** Connect your Telegram username or phone number. After the form is sent, visitors see an "Opening Telegram" card with their message, a copy button and a Telegram Web link on desktop. Included in the free plugin.
+* **Per-Channel Settings:** Set each channel's name, description, icon, colors and order. Choose whether it shows on desktop, mobile or both, and test the link from the editor.
+* **Leads by Channel:** Each lead shows which app it came from, and you can filter leads by channel.
+* **Coming Later:** Multiple Telegram agents, Telegram groups and channels, and lead alerts to Telegram.
 
 
 == Form Integrations ==
 FormyChat connects seamlessly with popular WordPress form and CRM plugins, which allows you to send form submissions directly to WhatsApp or WhatsApp Business. You can integrate forms in **two ways**:
 
 **1. Floating Chat Widget**
-Display a floating chat widget that lets visitors submit messages quickly. Leads collected through this chat button are sent directly to WhatsApp.
+Display a floating chat widget that lets visitors submit messages quickly. Leads collected through this chat button are sent directly to WhatsApp or Telegram.
 
 * **Compatible with:**
  * FormyChat (native form)
@@ -48,6 +56,8 @@ Display a floating chat widget that lets visitors submit messages quickly. Leads
  * Gravity Forms
  * Ninja Forms
  * Fluent Forms
+ * Forminator
+ * Formidable Forms
 
 **2. Embedded Form**
 
@@ -60,18 +70,25 @@ Embed any of your existing form and send submissions directly to WhatsApp or Wha
  * Ninja Forms
 
 == Additional Integrations ==
- FormyChat now includes **FluentCRM integration** which allows you to sync leads directly with your CRM system for follow-up and segmentation.
+* **FluentCRM Integration:** Sync your leads directly to FluentCRM for follow-up and segmentation, including tags and lists.
+* **Mailchimp Integration:** Sync your leads to Mailchimp audiences with tags and field mapping to automate your email follow-ups.
+* **Google Sheets Integration:** Sync your leads to Google Sheets automatically. Create a new spreadsheet or connect an existing one, and sync manually, on a schedule or in real time.
+* **WooCommerce Integration:** Add a WhatsApp button to your WooCommerce shop and product pages with dynamic product details, so customers can message you about a product instantly.
 
 * **Upcoming integrations include**:
  * MailPoet (upcoming)
- * Google Sheets (upcoming)
  * Webhooks (upcoming)
+ * Messenger (upcoming)
+ * Discord (upcoming)
 
 👁️ [View Demo](https://lnk.wppool.dev/X51U3qY) | 🚀 [Get ULTIMATE](https://lnk.wppool.dev/X9N1ZSn) | 🤝 [Join Our Facebook Community](https://lnk.wppool.dev/2vkSKvp)
 
 == Free Features ==
+* **Telegram Channel:**
+Add Telegram next to WhatsApp, or on its own, in the same floating widget. Visitors pick a channel, and their message opens in Telegram, or Telegram Web on desktop. Each lead is saved with its channel.
+
 * **Greetings popup (Welcome popup):** 
-Grab your visitor’s attention by welcoming them with a personalized greetings popup. You can choose your desired template, and customize the heading, popup message, heading size, message size, colors, font, and on-click action.
+Grab your visitor’s attention by welcoming them with a personalized greetings popup using the Simple template. You can customize the heading, popup message, heading size, message size, colors, font, and on-click action.
 
 * **Floating Contact Form Icon:** 
 Embed the WhatsApp contact form on any page with a customizable WhatsApp chat button. Your users can click on the floating chat icon and submit their info. You can choose between different sizes and alignment options for the button. Send data from the WordPress form to WhatsApp, including Business accounts in style.
@@ -83,7 +100,7 @@ Modify the call-to-action button text and font size to suit your design preferen
 Design your popup contact form with flexible styling options. Take advantage of multiple font styles, edit the header text, footer text and submit button label to fit your website’s look and feel.
 
 * **Access submitted contact details:** 
-View all form submissions directly from your WordPress dashboard. Each entry includes submission date, name, email, contact number and message details for easier tracking.
+View all form submissions directly from your WordPress dashboard, with unlimited leads access. Each entry includes submission date, name, email, contact number and message details for easier tracking.
 
 * **Merge Tags and Preset Messages:** 
 Use dynamic merge tags such as {url} or {title} to personalize your outgoing WhatsApp messages. These tags automatically pull information like the page URL or title. Preset messages allow you to save commonly used responses and manage customer interactions.
@@ -141,6 +158,9 @@ Allow users to select their country code before entering their phone number. Thi
 
 == Widget Customization ==
 
+* **Widget Styles for the Channel List:**
+Show your channels in 7 widget styles: Floating icons, List, Grid, Menu, Bubble menu, Chat window and Corner circle, in a vertical or horizontal layout, with 7 launcher icons to choose from. Floating icons is included in the free plugin.
+
 * **Custom Icon and Size:**
 Set any custom icon for your WhatsApp chat button and adjust its size to fit your site layout.
 
@@ -153,11 +173,17 @@ Modify **bubble text, color** and **background** to match your website’s theme
 * **Premium Fonts and Layout Options:**
 Choose from a variety of **premium fonts** to customize your chat widget’s appearance. Adjust form size and dimensions to suit your layout.
 
+* **Custom CSS:**
+Add your own CSS to style the widget and form exactly the way you want.
+
 
 == Greetings popup customization ==
 
 * **Premium Template Style**: 
-Access the premium popup templates and greet your visitors in style.
+Access the premium popup templates, including the Wave template, and greet your visitors in style.
+
+* **Greeting Call to Action**:
+Add a call-to-action button to your greeting popup.
 
 * **Custom Heading & Message Size**: 
 Customize the heading and popup message size exactly as you wish.
@@ -170,13 +196,13 @@ You can customize whether the popup will open the form on-click or redirect the 
 
 == 📑 Lead Management ==
 * **Access Leads and Details:**  
-  View all submitted messages and form data from a centralized dashboard. Each record includes submission **date, name, email, contact number** and **message details**.
+  View all submitted messages and form data from a centralized dashboard. Each record includes submission **date, name, email, contact number, message details** and the **channel** (WhatsApp or Telegram).
 
 * **Metadata and Filtering:**  
-  Access additional data such as form type or widget name. Filter, sort and search records by **date range, form name** or **keyword**.
+  Access additional data such as form type or widget name. Filter, sort and search records by **date range, form name, channel** or **keyword**.
 
 * **Export as CSV:**  
-  Download collected leads in CSV format for offline storage or reporting.
+  Download collected leads in CSV format, including the channel, for offline storage or reporting.
 
 == 📨 Email Notifications ==
 * Send contact form submissions to email alongside WhatsApp chat. Give yourself the luxury of receiving leads on multiple platforms and stay on top of your game.
@@ -202,7 +228,7 @@ Try FlexOrder - Bulk Order Sync with Google Sheet for WooCommerce | Manage WooCo
 
 == Installation ==
 1. Navigate to WP Dashboard>Plugins and search "FormyChat". Install and activate the plugin.
-2. Provide your WhatsApp number to receive form responses.
+2. Provide your WhatsApp number or Telegram username to receive form responses.
 3. Customize the widget and contact form.
 4. Save the widget to get started.
 
@@ -256,7 +282,7 @@ When a visitor picks Telegram in the widget and sends the form, their browser op
 Getting started with the plugin is extremely simple. Activate the plugin, provide your WhatsApp number, customize the widget, and activate the contact form to get started.
 
 = How to Connect Contact Form 7, WPForm, Gravity Form, Fluent Form, etc to WhatsApp and WhatsApp Business accounts? =
-There are two ways to send your preferred form leads directly to your WhatsApp account. You can either do it from **Contact Form 7 / WPForms / Gravity Forms / Fluent Forms** settings by adding your WhatsApp number and enabling the WhatsApp redirection or you can select your **Contact Form 7 / WPForms / Gravity Forms / Fluent Forms**  form , from the plugin settings to get a floating contact form.
+There are two ways to send your preferred form leads directly to your WhatsApp account. You can either do it from **Contact Form 7 / WPForms / Gravity Forms / Fluent Forms / Ninja Forms** settings by adding your WhatsApp number and enabling the WhatsApp redirection or you can select your **Contact Form 7 / WPForms / Gravity Forms / Fluent Forms / Ninja Forms / Forminator / Formidable Forms** form, from the plugin settings to get a floating contact form.
 
 = Can I use my own icon for the floating button? =
 Yes, you can use your own icon as the floating button.
@@ -265,7 +291,7 @@ Yes, you can use your own icon as the floating button.
 You can access all of your submitted leads from the Leads menu.
 
 = Can I customize the contact form? =
-FormyChat Premium version allows tons of detailed customization features. You can edit different form information including header text, submit button text, and form size.
+FormyChat Ultimate allows tons of detailed customization features. You can edit different form information including header text, submit button text, and form size.
 
 = How can I collect leads through the plugin? =
 The plugin automatically collects and sends the contact information from the form directly to your WhatsApp account. You can also access the leads through the plugin dashboard. Not only that. You can access different form submission data and metadata and export them in CSV format.
@@ -277,7 +303,7 @@ You can use our Contact Form 7 integration to do that. Once you enable WhatsApp 
 Yes. In the widget editor, open Channels and add Telegram next to WhatsApp (or on its own). Enter your Telegram username, and visitors can pick WhatsApp or Telegram from the widget. Their message opens in Telegram, ready to send, and the lead is saved in FormyChat with its channel.
 
 = How to solve the "Contact Form 7 forms not redirecting to WhatsApp" issue? =
-Please make sure that you have a proper SMTP setup on your website. WhatsApp redirection for CF7 forms does not work without an SMTP setup. 
+Please make sure that you have a proper SMTP setup on your website. WhatsApp redirection for CF7 forms does not work without an SMTP setup, unless you turn on **Disable email notifications** in the form's WhatsApp (FormyChat) tab.
 
 = Do I need to know any programming language for using this plugin? =
 No coding knowledge is required for using this plugin.
@@ -310,6 +336,9 @@ To build the assets yourself:
 
 
 == Changelog ==
+
+= 2.16.2 - 13 Dec, 2026 =
+* **Improvement:** Added compatibility with WordPress 7.2
 
 = 2.16.1 - 11 Nov, 2026 =
 * Maintenance update
