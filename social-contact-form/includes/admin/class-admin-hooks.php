@@ -258,12 +258,12 @@ if ( ! class_exists(__NAMESPACE__ . '\Hooks') ) {
                 $plugin = wppool_plugin_init('social_contact_form', $bg_image);
 
                 if ( $plugin && is_object( $plugin ) && method_exists( $plugin, 'set_campaign' ) ) {
-                    // BFCM 2026: 9 Nov 5 PM to 5 Dec 5 PM, Bangladesh Standard Time (UTC+6).
-                    $campaign_image = plugin_dir_url( FORMYCHAT_FILE ) . 'includes/wppool/bfcm-2026.jpg';
-                    $from           = '2026-11-09T17:00:00+06:00';
-                    $to             = '2026-12-05T17:00:00+06:00';
-                    $cta_text       = esc_html__( 'Claim The Deal →', 'formychat' );
-                    $button_link    = 'https://lnk.wppool.dev/3V1bPLj';
+                    // Holiday & New Year Sale 2026: 23 Dec 5 PM to 4 Jan 5 PM, Bangladesh Standard Time (UTC+6).
+                    $campaign_image = plugin_dir_url( FORMYCHAT_FILE ) . 'includes/wppool/holiday-2026.jpg';
+                    $from           = '2026-12-23T17:00:00+06:00';
+                    $to             = '2027-01-04T17:00:00+06:00';
+                    $cta_text       = esc_html__( 'Claim The Deal →', 'social-contact-form' );
+                    $button_link    = 'https://lnk.wppool.dev/foFwM7Z';
                     $repeat         = 3 * DAY_IN_SECONDS; // Timer shows 3 days and restarts every 3 days until $to.
                     $plugin->set_campaign( $campaign_image, $to, $from, $cta_text, $button_link, $repeat );
 

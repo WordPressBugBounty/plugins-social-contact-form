@@ -684,10 +684,12 @@ if ( ! class_exists( 'WPPOOL_Plugin' ) ) {
 						const mnts = Math.floor(seconds / 60);
 						seconds -= mnts * 60;
 		
-						$days.text(days);
-						$hours.text(hrs);
-						$minutes.text(mnts);
-						$seconds.text(seconds);
+						// Two digits, as in the campaign designs (02 : 23 : 59 : 48).
+						const pad = (n) => String(n).padStart(2, "0");
+						$days.text(pad(days));
+						$hours.text(pad(hrs));
+						$minutes.text(pad(mnts));
+						$seconds.text(pad(seconds));
 					}
 		
 					/**

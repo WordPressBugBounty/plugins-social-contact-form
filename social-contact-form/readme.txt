@@ -4,7 +4,7 @@ Tags: whatsapp chat, whatsapp, click to chat, whatsapp business, telegram
 Requires at least: 5.0
 Tested up to: 7.2
 Requires PHP: 5.6
-Stable tag: 2.16.2
+Stable tag: 2.16.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -336,6 +336,9 @@ To build the assets yourself:
 
 
 == Changelog ==
+
+= 2.16.3 - 21 Dec, 2026 =
+* **Improvement:** Maintenance update.
 
 = 2.16.2 - 13 Dec, 2026 =
 * **Improvement:** Added compatibility with WordPress 7.2
