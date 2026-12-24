@@ -41,6 +41,7 @@ if ( ! class_exists(__NAMESPACE__ . '\Hooks') ) {
          */
         public function add_actions() {
             add_action('admin_init', [ $this, 'init_appsero' ], 0);
+            add_action('admin_init', [ $this, 'init_wppool_sdk' ], 0);
             add_action('admin_init', [ $this, 'handle_safe_redirection' ]);
             add_action('admin_menu', [ $this, 'register_admin_menu' ], 10);
             add_action('admin_head', [ $this, 'admin_menu_styles' ]);
@@ -252,7 +253,17 @@ if ( ! class_exists(__NAMESPACE__ . '\Hooks') ) {
 
             // Active insights.
             $appsero->insights()->init();
+        }
 
+        /**
+         * Initialize the WPPOOL SDK and the running campaign.
+         *
+         * Kept separate from init_appsero() so the campaign still loads when the
+         * Appsero SDK is not bundled.
+         *
+         * @return void
+         */
+        public function init_wppool_sdk() {
             if ( function_exists('wppool_plugin_init') ) {
                 $bg_image = plugin_dir_url(FORMYCHAT_FILE) . '/includes/wppool/background-image.png';
                 $plugin = wppool_plugin_init('social_contact_form', $bg_image);
